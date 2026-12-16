@@ -1,0 +1,159 @@
+
+.philosophy {
+  position: relative;
+  min-height: 780px;
+  overflow: hidden;
+  background: #f8f6f0;
+  display: flex;
+  align-items: flex-start;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1250px;
+  min-height: 780px;
+  margin: 0 auto;
+  padding: 75px 6% 200px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+/* TEXT */
+
+.content {
+  max-width: 590px;
+  padding-top: 5px;
+  direction: rtl;
+  text-align: right;
+}
+
+/* EYEBROW */
+
+.eyebrow {
+  display: block;
+  margin-bottom: 22px;
+  color: #a38e56;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.8;
+}
+
+/* TITLE */
+
+.title {
+  margin-bottom: 35px;
+  color: #a38e56;
+  font-family: inherit;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.title em {
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* DESCRIPTION */
+
+.description {
+  max-width: 590px;
+  color: #55534e;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 2;
+  text-align: justify;
+}
+
+.description p + p {
+  margin-top: 8px;
+  justify-content: flex-start;
+}
+
+/* CALLIGRAPHY */
+
+.calligraphy {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.calligraphyImage {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* MOUNTAINS */
+
+.mountains {
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: 330px;
+}
+
+.mountainsImage {
+  object-fit: contain;
+  object-position: center bottom;
+  opacity: 0.85;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .philosophy {
+    min-height: 850px;
+  }
+
+  .container {
+    min-height: 850px;
+    padding: 65px 7% 150px;
+    flex-direction: column;
+    gap: 30px;
+  
+  }
+
+  .content {
+    max-width: 100%;
+  }
+
+  .title {
+    margin-bottom: 30px;
+    font-size: 44px;
+  }
+
+  .description {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .calligraphy {
+   
+    top: 330px;
+    right: 5%;
+    opacity: 0.16;
+  }
+
+  .calligraphyImage {
+    max-width: 200px;
+  }
+
+  .mountains {
+    height: 240px;
+  }
+
+
+
+}
