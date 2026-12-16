@@ -6,6 +6,7 @@ import Instructors from "@/features/instructors/Instructors";
 import About from "@/features/about/About";
 import Programs from "@/features/programs/Programs";
 import ArticlesSection from "@/features/articles/ArticlesSection";
+import GallerySection from "@/features/gallery/components/GallerySection";
 
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
 
       <Philosophy/>
       <ArticlesSection />
+      <GallerySection />
     </main>
   );
 }

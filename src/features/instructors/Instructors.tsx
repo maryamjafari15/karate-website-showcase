@@ -76,7 +76,7 @@ export default function Instructors() {
             </div>
 
             {/* Image Number */}
-            <span className="absolute bottom-2 right-0 z-20 font-serif text-5xl text-[#a38e56]">
+            <span className="absolute bottom-2 right-0 z-20  text-5xl text-[#a38e56]">
               ۰۱
             </span>
 

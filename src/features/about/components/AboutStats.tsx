@@ -9,7 +9,7 @@ export default function AboutStats() {
           key={stat.id}
           className="flex flex-col items-center gap-3 text-center"
         >
-          <span className="font-serif text-4xl font-semibold text-[#b82f32]">
+          <span className=" text-4xl font-semibold text-[#b82f32]">
             {stat.number}
           </span>
 

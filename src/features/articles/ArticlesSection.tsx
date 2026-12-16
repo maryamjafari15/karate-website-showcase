@@ -11,11 +11,11 @@ export default function ArticlesSection() {
       dir="rtl"
     >
       {/* JAPANESE DECORATION */}
-      <div className="pointer-events-none absolute -right-20 top-0 select-none font-serif text-[260px] leading-none text-[#a38e56]/[0.035]">
+      <div className="pointer-events-none absolute -right-20 top-0 select-none  text-[260px] leading-none text-[#a38e56]/[0.035]">
         道
       </div>
 
-      <div className="pointer-events-none absolute -left-20 bottom-0 select-none font-serif text-[220px] leading-none text-[#a38e56]/[0.035]">
+      <div className="pointer-events-none absolute -left-20 bottom-0 select-none  text-[220px] leading-none text-[#a38e56]/[0.035]">
         円
       </div>
 
