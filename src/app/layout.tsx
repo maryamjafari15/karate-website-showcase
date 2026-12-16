@@ -3,6 +3,9 @@ import type { Metadata } from "next";
 import { Vazirmatn } from "next/font/google";
 import "./globals.css";
 
+import SiteHeader from "@/components/layout/header-site/site-header";
+import Footer from "@/components/layout/footer-site/components/Footer";
+
 const vazirmatn = Vazirmatn({
   subsets: ["arabic", "latin"],
   variable: "--font-vazirmatn",
@@ -28,7 +31,11 @@ export default function RootLayout({
       className={vazirmatn.variable}
     >
       <body className="min-h-screen flex flex-col antialiased">
+        <SiteHeader />
+
         {children}
+
+        <Footer />
       </body>
     </html>
   );

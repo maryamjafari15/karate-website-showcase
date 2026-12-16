@@ -1,9 +1,11 @@
 
+
 export const navigation = [
-  { title: "صفحه اصلی", href: "#home" },
-  { title: "درباره ما", href: "#about" },
-  { title: "دوره‌های آموزشی", href: "#programs" },
-  { title: "رویدادها", href: "#events" },
-  { title: "مقالات", href: "#articles" },
-  { title: "تماس با ما", href: "#contact" },
+  { title: "صفحه اصلی", href: "/" },  
+  { title: "مربیان", href: "/coaches" },
+  { title: "گالری تصاویر", href: "/gallery" },
+  { title: "مقالات", href: "/articles" },
+  { title: "درباره ما", href: "/about" },
+  { title: "تماس با ما", href: "/contact" },
 ];
+

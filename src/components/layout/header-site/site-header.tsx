@@ -4,6 +4,8 @@
 import { useEffect, useState } from "react";
 import { navigation } from "@/data/navigation";
 import styles from "./site-header.module.css";
+import Link from "next/link";
+import {  ArrowUpLeft } from "lucide-react";
 
 export default function SiteHeader() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -49,8 +51,10 @@ export default function SiteHeader() {
     >
       <div className={styles.container}>
         {/* Logo */}
-        <a
-          href="#home"
+        <Link
+          href="/"
+          
+          
           className={styles.logo}
           aria-label="باشگاه کاراته - صفحه اصلی"
           onClick={closeMenu}
@@ -60,22 +64,24 @@ export default function SiteHeader() {
             کاراته
             <small>باشگاه تخصصی</small>
           </span>
-        </a>
+        </Link>
 
         {/* Desktop Navigation */}
         <nav className={styles.desktopNav} aria-label="منوی اصلی">
           {navigation.map((item) => (
-            <a key={item.href} href={item.href} className={styles.navLink}>
+            <Link key={item.href} href={item.href} className={styles.navLink}>
               {item.title}
-            </a>
+            </Link>
           ))}
         </nav>
 
         {/* Register */}
-        <a href="#contact" className={styles.registerButton}>
+        <Link href="/registration" className={styles.registerButton}>
           <span>ثبت‌نام در باشگاه</span>
-          <span className={styles.buttonArrow} aria-hidden="true">↗</span>
-        </a>
+         <span className={styles.buttonArrow} aria-hidden="true">
+  <ArrowUpLeft size={18} strokeWidth={1.8} />
+</span>
+        </Link>
 
         {/* Mobile Menu Button */}
         <button
