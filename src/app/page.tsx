@@ -3,6 +3,8 @@ import SiteHeader from "@/components/layout/site-header";
 import Hero from "@/features/hero/components/hero-section";
 import Philosophy from "@/features/philosophy/Philosophy";
 import Instructors from "@/features/instructors/Instructors";
+import About from "@/features/about/About";
+import Programs from "@/features/programs/Programs";
 
 export default function Home() {
   return (
@@ -10,6 +12,8 @@ export default function Home() {
       <SiteHeader />
       <Hero />
       <Instructors />
+      <About />
+      <Programs />
       <Philosophy/>
     </main>
   );
