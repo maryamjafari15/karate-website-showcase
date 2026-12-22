@@ -8,27 +8,29 @@ export default function About() {
     <section
       id="about"
       dir="rtl"
-      className="relative overflow-hidden bg-[#f7f5ef] py-24 md:py-32"
+      className="relative overflow-hidden bg-[#f7f5ef] py-20 md:py-32"
     >
-      <div className="mx-auto max-w-7xl px-6 md:px-12">
+      <div className="mx-auto w-full max-w-7xl px-5 md:px-12">
 
         {/* Main Content */}
-        <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
+        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-20">
 
           {/* Text */}
-          <div className="order-2 lg:order-1">
+          <div className="order-2 w-full min-w-0 lg:order-1">
             <AboutContent />
           </div>
 
-          {/* Single Image Slider */}
-          <div className="order-1 lg:order-2">
+          {/* Image Slider */}
+          <div className="order-1 w-full min-w-0 lg:order-2">
             <AboutSlider />
           </div>
 
         </div>
 
         {/* Summary Information */}
-        <AboutStats />
+        <div className="w-full min-w-0">
+          <AboutStats />
+        </div>
 
       </div>
     </section>

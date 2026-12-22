@@ -3,13 +3,14 @@ import { aboutStats } from "../data/aboutStats";
 
 export default function AboutStats() {
   return (
-    <div className="mt-16 grid grid-cols-1 gap-10 border-t border-[#ded8c9] pt-10 sm:grid-cols-3">
-      {aboutStats.map((stat, index) => (
+    <div className="mt-12 grid w-full min-w-0 grid-cols-1 gap-8 border-t border-[#ded8c9] pt-8 sm:grid-cols-3 sm:gap-6">
+
+      {aboutStats.map((stat) => (
         <div
           key={stat.id}
-          className="flex flex-col items-center gap-3 text-center"
+          className="flex min-w-0 flex-col items-center gap-3 text-center"
         >
-          <span className=" text-4xl font-semibold text-[#b82f32]">
+          <span className="text-3xl font-semibold text-[#b82f32] sm:text-4xl">
             {stat.number}
           </span>
 
@@ -22,6 +23,7 @@ export default function AboutStats() {
           </span>
         </div>
       ))}
+
     </div>
   );
 }

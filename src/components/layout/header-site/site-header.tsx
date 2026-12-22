@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { navigation } from "@/data/navigation";
 import styles from "./site-header.module.css";
 import Link from "next/link";
-import {  ArrowUpLeft } from "lucide-react";
+import {  ArrowBigLeftDash } from "lucide-react";
 
 export default function SiteHeader() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -78,8 +78,9 @@ export default function SiteHeader() {
         {/* Register */}
         <Link href="/registration" className={styles.registerButton}>
           <span>ثبت‌نام در باشگاه</span>
-         <span className={styles.buttonArrow} aria-hidden="true">
-  <ArrowUpLeft size={18} strokeWidth={1.8} />
+         <span className="pb-1" aria-hidden="true">
+  <ArrowBigLeftDash size={20} strokeWidth={2} />
+  
 </span>
         </Link>
 
