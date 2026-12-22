@@ -14,7 +14,8 @@
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "swiper": "^14.5.0"
+    "swiper": "^14.5.0",
+    "yet-another-react-lightbox": "^3.33.2"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
