@@ -23,18 +23,18 @@ export default function Achievements() {
       dir="rtl"
       className="relative overflow-hidden bg-dark-surface py-20 md:py-28"
     >
-      <div className="mx-auto grid w-[90%] max-w-7xl items-center gap-12 md:grid-cols-2 md:gap-16">
+    <div className="mx-auto grid w-[90%] max-w-7xl grid-cols-1 items-start gap-12 md:grid-cols-2 md:items-center md:gap-16">
 
         {/* Certificate Slider */}
-        <div className="relative group">
+       <div className="relative min-w-0">
 
-          <div className="relative aspect-[5/4] overflow-hidden bg-black/20">
-
+  <div className="relative aspect-[4/3] w-full min-w-0 overflow-hidden bg-black/20 md:aspect-[5/4]">
          
 <Swiper
   modules={[Autoplay, Navigation, Pagination, EffectFade]}
   effect="fade"
   fadeEffect={{ crossFade: true }}
+  slidesPerView={1}
   loop
   speed={800}
   autoplay={{
@@ -50,10 +50,10 @@ export default function Achievements() {
     el: ".achievement-pagination",
     clickable: true,
   }}
-  className="h-full w-full"
+  className="!h-full !w-full"
 >
   {achievements.map((item, index) => (
-    <SwiperSlide key={item.id}>
+    <SwiperSlide key={item.id} className="!h-full">
       <div className="relative h-full w-full">
         <Image
           src={item.image}
@@ -98,7 +98,7 @@ export default function Achievements() {
         </div>
 
         {/* Achievement Content */}
-        <div>
+        <div className="min-w-0 w-full">
           <span className="text-xs font-semibold tracking-[0.35em] text-text-gold">
             ACHIEVEMENTS
           </span>
