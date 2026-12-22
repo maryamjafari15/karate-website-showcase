@@ -42,7 +42,7 @@ export default function Programs() {
     <section
       id="programs"
       dir="rtl"
-      className="relative overflow-hidden bg-[#f5f3ee] px-6 py-24 md:px-12 lg:px-20 lg:py-32"
+      className="relative overflow-hidden bg-background px-6 py-24 md:px-12 lg:px-20 lg:py-32"
     >
       <div className="mx-auto max-w-7xl">
 
@@ -50,29 +50,29 @@ export default function Programs() {
         <div className="mb-16 grid grid-cols-1 gap-8 lg:mb-20 lg:grid-cols-2 lg:items-end">
 
           <div>
-            <span className="mb-6 block text-xs font-semibold tracking-[0.3em] text-[#a38e56]">
+            <span className="mb-6 block text-xs font-semibold tracking-[0.3em] text-text-gold">
               مسیر یادگیری
             </span>
 
-            <h2 className="text-4xl font-bold leading-[1.7] text-[#252525] md:text-5xl lg:text-6xl">
+            <h2 className="text-4xl font-bold leading-[1.7] text-foreground md:text-5xl lg:text-6xl">
               هنر کاراته،
               <br />
-              <span className="font-normal text-[#a38e56]">
+              <span className="font-normal text-text-gold">
                 مسیری برای زندگی
               </span>
             </h2>
           </div>
 
           <div className="flex flex-col gap-5 lg:items-start lg:pb-3">
-            <p className="max-w-lg text-sm leading-9 text-[#777] md:text-base">
+            <p className="max-w-lg text-sm leading-9 text-text-secondary md:text-base">
               هر فرد مسیر منحصر‌به‌فردی برای پیشرفت دارد.
               برنامه‌های آموزشی ما با توجه به سن، توانایی
               و اهداف هنرجویان طراحی شده‌اند تا هر قدم،
               شروعی برای رشد بیشتر باشد.
             </p>
 
-            <div className="flex items-center gap-3 text-xs tracking-widest text-[#a38e56]">
-              <span className="h-px w-10 bg-[#a38e56]" />
+            <div className="flex items-center gap-3 text-xs tracking-widest text-text-gold">
+              <span className="h-px w-10 bg-gold-light" />
               DISCOVER YOUR PATH
             </div>
           </div>
@@ -89,12 +89,12 @@ export default function Programs() {
         </div>
 
         {/* Bottom */}
-        <div className="mt-16 flex flex-col items-center justify-between gap-5 border-t border-[#dedbd3] pt-8 md:flex-row">
-          <p className="text-sm text-[#777]">
+        <div className="mt-16 flex flex-col items-center justify-between gap-5 border-t border-border pt-8 md:flex-row">
+          <p className="text-sm text-text-secondary">
             قدم اول را بردار؛ مسیر پیشرفت از همین‌جا آغاز می‌شود.
           </p>
 
-          <span className="text-sm font-semibold text-[#a38e56]">
+          <span className="text-sm font-semibold text-text-gold">
             一歩ずつ — قدم به قدم
           </span>
         </div>

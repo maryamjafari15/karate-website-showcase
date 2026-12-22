@@ -78,51 +78,58 @@ export default function ArticleCarousel() {
 
       {/* CARDS */}
 
-      <div
-        className="grid grid-cols-[0.72fr_1fr_0.72fr] items-center gap-2 overflow-visible md:grid-cols-[0.9fr_1.15fr_0.9fr] md:gap-5"
-        dir="ltr"
-      >
-        {visibleArticles.map(({ article, position }) => {
-          const isActive = position === 0;
+    
+{/* CARDS */}
 
-          return (
-            <div
-              key={article.id}
-              className="flex items-center justify-center"
-            >
-              <motion.div
-                className={`
-                  w-full cursor-pointer
-                  ${
-                    isActive
-                      ? "h-[430px] md:h-[490px]"
-                      : "h-[360px] md:h-[420px]"
-                  }
-                `}
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{
-                  opacity: isActive ? 1 : 0.78,
-                  scale: isActive ? 1 : 0.88,
-                  y: isActive ? -8 : 8,
-                }}
-                transition={{
-                  duration: 0.55,
-                  ease: [0.22, 1, 0.36, 1],
-                }}
-                onClick={() => {
-                  if (position === -1) prevSlide();
-                  if (position === 1) nextSlide();
-                }}
-              >
-                <ArticleCard
-                  article={article}
-                  isActive={isActive}
-                />
-              </motion.div>
-            </div>
-          );
-        })}
+<div
+  className="grid grid-cols-1 items-center gap-2 overflow-visible md:grid-cols-[0.9fr_1.15fr_0.9fr] md:gap-5"
+  dir="ltr"
+>
+  {visibleArticles.map(({ article, position }) => {
+    const isActive = position === 0;
+
+    return (
+      <div
+        key={article.id}
+        className={`
+          ${isActive ? "flex" : "hidden md:flex"}
+          items-center justify-center
+        `}
+      >
+        <motion.div
+          className={`
+            w-full cursor-pointer
+            ${
+              isActive
+                ? "h-[430px] md:h-[490px]"
+                : "h-[420px]"
+            }
+          `}
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{
+            opacity: isActive ? 1 : 0.78,
+            scale: isActive ? 1 : 0.88,
+            y: isActive ? -8 : 8,
+          }}
+          transition={{
+            duration: 0.55,
+            ease: [0.22, 1, 0.36, 1],
+          }}
+          onClick={() => {
+            if (position === -1) prevSlide();
+            if (position === 1) nextSlide();
+          }}
+        >
+          <ArticleCard
+            article={article}
+            isActive={isActive}
+          />
+        </motion.div>
       </div>
+    );
+  })}
+</div>
+
 
       {/* PAGINATION */}
 

@@ -101,7 +101,7 @@ export default function AboutSlider() {
         <div className="h-[2px] min-w-0 flex-1 overflow-hidden bg-[#e5ded2]">
 
           <div
-            className="h-full bg-[#b82f32] transition-all duration-500"
+            className="h-full bg-brand-dark transition-all duration-500"
             style={{
               width: `${total ? ((activeIndex + 1) / total) * 100 : 0}%`,
             }}

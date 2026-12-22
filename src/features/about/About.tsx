@@ -8,7 +8,7 @@ export default function About() {
     <section
       id="about"
       dir="rtl"
-      className="relative overflow-hidden bg-[#f7f5ef] py-20 md:py-32"
+      className="relative overflow-hidden bg-background py-20 md:py-32"
     >
       <div className="mx-auto w-full max-w-7xl px-5 md:px-12">
 

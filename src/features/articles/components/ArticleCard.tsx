@@ -20,11 +20,11 @@ export default function ArticleCard({
       onClick={onClick}
       className={`
         group relative flex h-full flex-col overflow-hidden
-        rounded-2xl border bg-[#FCF9F2]
+        rounded-2xl border bg-surface
         transition-colors duration-300
         ${
           isActive
-            ? "border-[#b39b65] shadow-[0_15px_45px_rgba(74,58,32,0.12)]"
+            ? "border-text-gold shadow-[0_15px_45px_rgba(74,58,32,0.12)]"
             : "border-[#e8dfd0] shadow-[0_8px_25px_rgba(74,58,32,0.06)]"
         }
       `}
@@ -51,8 +51,9 @@ export default function ArticleCard({
           {article.category}
         </span>
 
+        {/* JAPANESE SEAL */}
         {isActive && (
-          <span className="absolute left-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-[#a38e56] text-sm text-white">
+          <span className="absolute left-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-brand text-sm text-white">
             道
           </span>
         )}
@@ -66,41 +67,44 @@ export default function ArticleCard({
         `}
         dir="rtl"
       >
-        <div className="flex items-center gap-2 text-[10px] text-[#a38e56]">
+        {/* META */}
+        <div className="flex items-center gap-2 text-[10px] text-text-gold">
           <span>{article.date}</span>
-          <span className="h-1 w-1 rounded-full bg-[#b39b65]" />
+          <span className="h-1 w-1 rounded-full bg-text-gold" />
           <span>{article.readTime}</span>
         </div>
 
+        {/* TITLE */}
         <h3
           className={`
             font-[family-name:var(--font-persian)]
-            leading-8 text-[#29251f]
+            leading-8 text-foreground
             ${isActive ? "text-lg md:text-xl" : "text-sm md:text-base"}
           `}
         >
           {article.title}
         </h3>
 
+        {/* EXCERPT */}
         <p
           className={`
-            leading-7 text-[#888074]
+            leading-7 text-text-secondary
             ${isActive ? "line-clamp-2 text-xs" : "line-clamp-2 text-[11px]"}
           `}
         >
           {article.excerpt}
         </p>
 
+        {/* FOOTER */}
         <div className="mt-auto flex items-center justify-between border-t border-[#eae2d5] pt-3">
           <Link
             href={article.href}
             onClick={(event) => event.stopPropagation()}
-            className="inline-flex items-center gap-2 text-xs text-[#9b8350] transition-all hover:gap-3"
+            className="inline-flex items-center gap-2 text-xs text-text-gold transition-all hover:gap-3"
           >
             ادامه مطلب
-            <span>
-              <ArrowLeft className="h-3 w-3" />
-            </span>
+
+            <ArrowLeft className="h-3 w-3" />
           </Link>
 
           <span className="text-[10px] tracking-widest text-[#c2b69f]">

@@ -10,15 +10,15 @@ export default function AboutStats() {
           key={stat.id}
           className="flex min-w-0 flex-col items-center gap-3 text-center"
         >
-          <span className="text-3xl font-semibold text-[#b82f32] sm:text-4xl">
+          <span className="text-3xl font-semibold text-brand-dark sm:text-4xl">
             {stat.number}
           </span>
 
-          <span className="text-sm font-semibold tracking-[0.15em] text-[#a38e56]">
+          <span className="text-sm font-semibold tracking-[0.15em] text-text-gold">
             {stat.value}
           </span>
 
-          <span className="text-sm text-[#77746c]">
+          <span className="text-sm text-text-secondary">
             {stat.label}
           </span>
         </div>

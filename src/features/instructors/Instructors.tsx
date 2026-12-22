@@ -14,7 +14,7 @@ export default function Instructors() {
     <section
       id="instructors"
       dir="rtl"
-      className="relative overflow-hidden bg-[#faf9f6] py-20 md:py-28"
+      className="relative overflow-hidden bg-background py-20 md:py-28"
     >
       <div className="mx-auto w-[88%] max-w-[1180px]">
 
@@ -26,16 +26,16 @@ export default function Instructors() {
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
         >
-          <span className="mb-5 block text-[11px] font-semibold tracking-[2px] text-[#a38e56]">
+          <span className="mb-5 block text-[11px] font-semibold tracking-[2px] text-text-gold">
             ۰۱ / تیم مربیان
           </span>
 
-          <h2 className="mb-5 text-4xl font-medium leading-tight text-[#202124] md:text-6xl">
+          <h2 className="mb-5 text-4xl font-medium leading-tight text-foreground md:text-6xl">
             استادان و
-            <span className="text-[#b82f32]"> مربیان ما</span>
+            <span className="text-brand"> مربیان ما</span>
           </h2>
 
-          <p className="max-w-[420px] text-sm leading-9 text-[#77736c]">
+          <p className="max-w-[420px] text-sm leading-9 text-text-secondary">
             تجربه، تعهد و روح هنرهای رزمی؛
             در کنار استادانی که مسیر پیشرفت را برای شما هموار می‌کنند.
           </p>
@@ -56,9 +56,9 @@ export default function Instructors() {
             {/* Circle Background */}
             <div className="absolute aspect-square w-[78%] rounded-full bg-[#e9e1d3] opacity-70">
 
-              <div className="absolute -inset-3 rounded-full border-2 border-[#a38e56]/50" />
+              <div className="absolute -inset-3 rounded-full border-2 border-gold-light/50" />
 
-              <div className="absolute -inset-5 rotate-[-12deg] scale-x-[0.94] rounded-full border border-[#a38e56]/30" />
+              <div className="absolute -inset-5 rotate-[-12deg] scale-x-[0.94] rounded-full border border-gold-light/30" />
 
             </div>
 
@@ -76,7 +76,7 @@ export default function Instructors() {
             </div>
 
             {/* Image Number */}
-            <span className="absolute bottom-2 right-0 z-20  text-5xl text-[#a38e56]">
+            <span className="absolute bottom-2 right-0 z-20 text-5xl text-text-gold">
               ۰۱
             </span>
 
@@ -85,47 +85,47 @@ export default function Instructors() {
           {/* Instructor Information */}
           <div className="max-w-[440px]">
 
-            <span className="mb-5 block text-xs font-bold text-[#b82f32]">
+            <span className="mb-5 block text-xs font-bold text-brand">
               استاد ارشد مجموعه
             </span>
 
-            <h3 className="mb-4 text-4xl font-medium text-[#202124] md:text-5xl">
+            <h3 className="mb-4 text-4xl font-medium text-foreground md:text-5xl">
               {headInstructor.name}
             </h3>
 
-            <span className="mb-3 block text-sm font-semibold text-[#a38e56]">
+            <span className="mb-3 block text-sm font-semibold text-text-gold">
               {headInstructor.rank}
             </span>
 
-            <span className="block text-xs text-[#88837a]">
+            <span className="block text-xs text-text-secondary">
               {headInstructor.experience}
             </span>
 
-            <p className="my-7 text-sm leading-9 text-[#68645e]">
+            <p className="my-7 text-sm leading-9 text-text-secondary">
               {headInstructor.description}
             </p>
 
             <a
               href="/instructors/head-instructor"
-              className="group inline-flex items-center gap-4 border-b border-[#a38e56] pb-2 text-xs font-bold text-[#202124] transition-all duration-300 hover:gap-6 hover:text-[#b82f32]"
+              className="group inline-flex items-center gap-4 border-b border-brand pb-2 text-xs font-bold text-foreground transition-all duration-300 hover:gap-6 hover:text-brand"
             >
               مشاهده رزومه کامل
-              <span className="text-lg text-[#b82f32]">↖</span>
+              <span className="text-lg text-brand">↖</span>
             </a>
 
           </div>
         </motion.article>
 
         {/* Senior Instructors */}
-        <div className="border-t border-[#e6e0d6] pt-12">
+        <div className="border-t border-border pt-12 ">
 
           <div className="mb-9 flex items-center justify-between">
 
-            <h3 className="text-2xl font-medium text-[#202124] md:text-3xl">
+            <h3 className="text-2xl font-medium text-foreground md:text-3xl">
               مربیان ارشد
             </h3>
 
-            <span className="text-xs tracking-widest text-[#a38e56]">
+            <span className="text-xs tracking-widest text-text-gold">
               ۰۲ — ۰۳
             </span>
 
@@ -148,7 +148,7 @@ export default function Instructors() {
               >
 
                 {/* Image */}
-                <div className="relative aspect-[4/5] overflow-hidden bg-[#eee9df]">
+                <div className="relative aspect-[4/5] overflow-hidden bg-[#eee9df] rounded-[10px]">
 
                   <Image
                     src={instructor.image}
@@ -163,28 +163,28 @@ export default function Instructors() {
                 {/* Information */}
                 <div>
 
-                  <span className="mb-3 block text-[11px] font-bold text-[#b82f32]">
+                  <span className="mb-3 block text-[11px] font-bold text-brand">
                     {instructor.role}
                   </span>
 
-                  <h4 className="mb-3 text-xl font-medium text-[#202124] md:text-2xl">
+                  <h4 className="mb-3 text-xl font-medium text-foreground md:text-2xl">
                     {instructor.name}
                   </h4>
 
-                  <span className="mb-2 block text-xs font-semibold text-[#a38e56]">
+                  <span className="mb-2 block text-xs font-semibold text-text-gold">
                     {instructor.rank}
                   </span>
 
-                  <p className="mb-5 text-[11px] leading-7 text-[#88837a]">
+                  <p className="mb-5 text-[11px] leading-7 text-text-secondary">
                     {instructor.experience}
                   </p>
 
                   <a
                     href={`/instructors/${instructor.id}`}
-                    className="inline-flex items-center gap-3 border-b border-[#a38e56] pb-2 text-[10px] font-bold text-[#202124] transition-all hover:gap-5 hover:text-[#b82f32]"
+                    className="inline-flex items-center gap-3 border-b border-brand  pb-2 text-[10px] font-bold text-foreground transition-all hover:gap-5 hover:text-brand"
                   >
                     مشاهده رزومه
-                    <span className="text-base text-[#b82f32]">↖</span>
+                    <span className="text-base text-brand">↖</span>
                   </a>
 
                 </div>

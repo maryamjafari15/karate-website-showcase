@@ -10,7 +10,7 @@ import GallerySection from "@/features/gallery/components/GallerySection";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-screen bg-background text-foreground">
       
       <Hero />
       <Instructors />

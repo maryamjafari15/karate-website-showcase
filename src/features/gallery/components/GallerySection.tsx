@@ -12,7 +12,7 @@ export default function GallerySection() {
   return (
     <section
       dir="rtl"
-      className="relative overflow-hidden bg-[#F6F1E7] py-24 md:py-32"
+      className="relative overflow-hidden bg-background py-24 md:py-32"
     >
       {/* Decorative Background */}
       <div className="pointer-events-none absolute -right-20 top-10 select-none text-[220px]  text-[#a38e56]/[0.04]">
@@ -20,17 +20,17 @@ export default function GallerySection() {
       </div>
 
       <div className="relative z-10 mb-14 px-5 text-center md:mb-20">
-        <span className="mb-5 block text-[10px] font-semibold tracking-[5px] text-[#a38e56]">
+        <span className="mb-5 block text-[10px] font-semibold tracking-[5px] text-text-gold">
           MOMENTS OF THE DOJO
         </span>
 
-        <h2 className="mb-5  text-3xl text-[#30271e] md:text-5xl">
+        <h2 className="mb-5  text-3xl text-foreground md:text-5xl">
           لحظه‌هایی از مسیر
         </h2>
 
-        <div className="mx-auto mb-6 h-px w-16 bg-[#a38e56]" />
+        <div className="mx-auto mb-6 h-px w-16 bg-text-gold" />
 
-        <p className="mx-auto max-w-xl text-sm leading-8 text-[#776e62] md:text-base">
+        <p className="mx-auto max-w-xl text-sm leading-8 text-text-secondary md:text-base">
           نگاهی به لحظه‌های تمرین، تلاش، دوستی و پیشرفت
           در مسیر هنر کاراته.
         </p>

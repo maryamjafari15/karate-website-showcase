@@ -18,6 +18,7 @@
 }
 
 /* Background */
+
 .background {
   position: absolute;
   inset: 0;
@@ -30,13 +31,15 @@
   height: 100%;
 }
 
-/* Optional subtle overlay for text readability */
+/* Overlay */
+
 .hero::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
   pointer-events: none;
+
   background: linear-gradient(
     90deg,
     rgba(255, 255, 255, 0.12),
@@ -46,6 +49,7 @@
 }
 
 /* Main Layout */
+
 .heroLayout {
   position: relative;
   z-index: 1;
@@ -64,6 +68,7 @@
 }
 
 /* Text Content */
+
 .container {
   flex: 1;
   min-width: 0;
@@ -81,7 +86,8 @@
   align-items: center;
   gap: 10px;
   margin-bottom: 22px;
-  color: var(--brand, #b82f32);
+
+  color: var(--brand);
   font-size: 15px;
   font-weight: 800;
   letter-spacing: -0.2px;
@@ -92,12 +98,13 @@
   width: 28px;
   height: 3px;
   border-radius: 10px;
-  background: var(--brand, #b82f32);
+  background: var(--brand);
 }
 
 .title {
   margin: 0;
-  color: #202124;
+
+  color: var(--foreground);
   font-size: clamp(38px, 4.3vw, 64px);
   font-weight: 900;
   line-height: 1.55;
@@ -105,7 +112,7 @@
 }
 
 .title span {
-  color: var(--brand, #b82f32);
+  color: var(--brand);
   position: relative;
   display: inline-block;
 }
@@ -113,13 +120,15 @@
 .description {
   max-width: 510px;
   margin: 22px 0 30px;
-  color: #626262;
+
+  color: var(--text-secondary);
   font-size: clamp(14px, 1.2vw, 17px);
   font-weight: 400;
   line-height: 2.2;
 }
 
 /* Actions */
+
 .actions {
   display: flex;
   align-items: center;
@@ -135,9 +144,11 @@
   justify-content: center;
   gap: 12px;
   padding: 0 24px;
+
   border-radius: 10px;
   font-size: 14px;
   font-weight: 800;
+
   transition:
     transform 250ms ease,
     background-color 250ms ease,
@@ -146,17 +157,22 @@
     border-color 250ms ease;
 }
 
+/* Primary Button */
+
 .primaryButton {
   color: #fff;
-  background: var(--brand, #b82f32);
-  border: 1px solid var(--brand, #b82f32);
+  background: var(--brand);
+  border: 1px solid var(--brand);
+
   box-shadow: 0 8px 22px rgba(184, 47, 50, 0.2);
 }
 
 .primaryButton:hover {
-  background: var(--brand-dark, #962629);
-  border-color: var(--brand-dark, #962629);
+  background: var(--brand-dark);
+  border-color: var(--brand-dark);
+
   transform: translateY(-4px);
+
   box-shadow: 0 13px 28px rgba(184, 47, 50, 0.3);
 }
 
@@ -165,37 +181,44 @@
   transform: translateY(-1px);
 }
 
+/* Secondary Button */
+
 .secondaryButton {
-  color: #252525;
-  background: rgba(255, 255, 255, 0.58);
+  color: var(--foreground);
+  background: rgba(248, 245, 240, 0.78);
   border: 1px solid rgba(32, 33, 36, 0.16);
+
   backdrop-filter: blur(8px);
 }
 
 .secondaryButton:hover {
-  color: var(--brand, #b82f32);
-  border-color: var(--brand, #b82f32);
-  background: #fff;
+  color: var(--brand);
+  border-color: var(--brand);
+  background: var(--surface);
+
   transform: translateY(-4px);
+
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
 /* Artwork */
+
 .artwork {
   position: relative;
   flex: 1;
   min-width: 0;
   min-height: 590px;
+
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-
 .ensoWrapper {
   position: absolute;
   inset: 0;
   z-index: 0;
+
   display: flex;
   align-items: center;
   justify-content: center;
@@ -204,8 +227,10 @@
 .karatekaWrapper {
   position: relative;
   z-index: 2;
+
   width: 85%;
   max-width: 550px;
+
   display: flex;
   align-items: center;
   justify-content: center;
@@ -215,8 +240,10 @@
   width: 112%;
   max-width: 740px;
   height: auto;
+
   object-fit: contain;
   opacity: 0.68;
+
   transform: rotate(45deg) scale(1.12);
   pointer-events: none;
 }
@@ -224,53 +251,64 @@
 .karateka {
   width: 100%;
   height: auto;
+
   object-fit: contain;
   pointer-events: none;
 }
 
-
 /* Scroll Indicator */
+
 .scroll {
   position: absolute;
   bottom: 25px;
   left: 50%;
   z-index: 3;
+
   width: 42px;
   height: 42px;
+
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #333;
+
+  color: var(--foreground);
   border: 1px solid rgba(32, 33, 36, 0.2);
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.5);
+
+  background: rgba(248, 245, 240, 0.7);
   backdrop-filter: blur(8px);
+
   transform: translateX(-50%);
+
   transition:
     color 250ms ease,
     background-color 250ms ease,
     border-color 250ms ease,
     bottom 250ms ease;
+
   animation: scrollFloat 2s ease-in-out infinite;
 }
 
 .scroll:hover {
   bottom: 30px;
+
   color: #fff;
-  border-color: var(--brand, #b82f32);
-  background: var(--brand, #b82f32);
+  border-color: var(--brand);
+  background: var(--brand);
 }
 
 @keyframes scrollFloat {
   0%, 100% {
     margin-bottom: 0;
   }
+
   50% {
     margin-bottom: 7px;
   }
 }
 
 /* Tablet */
+
 @media (max-width: 1024px) {
   .heroLayout {
     width: 92%;
@@ -295,6 +333,7 @@
 }
 
 /* Mobile */
+
 @media (max-width: 768px) {
   .hero {
     min-height: auto;
@@ -359,6 +398,7 @@
 }
 
 /* Small Mobile */
+
 @media (max-width: 420px) {
   .artwork {
     min-height: 320px;
@@ -381,6 +421,7 @@
 }
 
 /* Accessibility */
+
 @media (prefers-reduced-motion: reduce) {
   .scroll {
     animation: none;
