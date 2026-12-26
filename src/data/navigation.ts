@@ -6,6 +6,6 @@ export const navigation = [
   { title: "گالری تصاویر", href: "/gallery" },
   { title: "مقالات", href: "/articles" },
   { title: "درباره ما", href: "/about" },
-  { title: "تماس با ما", href: "/contact" },
+  { title: "ارتباط با ما", href: "/contact" },
 ];
 
